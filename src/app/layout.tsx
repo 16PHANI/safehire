@@ -4,6 +4,7 @@ import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import "./globals.css";
 
+import { Analytics } from "@vercel/analytics/next";
 import { cn } from "@/lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
 import { SavedJobsProvider } from "@/components/saved-jobs";
@@ -93,6 +94,7 @@ export default function RootLayout({
             <Footer />
           </SavedJobsProvider>
         </ThemeProvider>
+        <Analytics />
       </body>
     </html>
   );
