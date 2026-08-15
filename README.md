@@ -120,7 +120,7 @@ pnpm install
 pnpm dev
 ```
 
-Open **http://localhost:3000**.
+Then open the URL your terminal prints, usually **http://localhost:3000** (Next.js picks the next free port, for example 3001, if 3000 is already in use).
 
 ### All scripts
 
