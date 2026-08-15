@@ -412,7 +412,7 @@ export function JobBoard({
             <div className="mb-5 flex flex-wrap gap-2">
               {filters.q.trim() && (
                 <FilterChip
-                  label={`“${filters.q.trim()}”`}
+                  label={`"${filters.q.trim()}"`}
                   onRemove={() => setFilters((f) => ({ ...f, q: "" }))}
                 />
               )}

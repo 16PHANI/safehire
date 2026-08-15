@@ -5,7 +5,7 @@ import { Braces, Terminal, ArrowUpRight } from "lucide-react";
 export const metadata: Metadata = {
   title: "Documentation",
   description:
-    "Complete feature documentation for SafeHire — the job board, its trust & safety scam-detection engine, the API, architecture, data pipeline, and deployment.",
+    "Complete feature documentation for SafeHire, the job board, its trust & safety scam-detection engine, the API, architecture, data pipeline, and deployment.",
 };
 
 interface Section {
@@ -67,21 +67,21 @@ const SECTIONS: Section[] = [
         </Feature>
         <Feature title="Faceted filters">
           Filter by category, work style (remote/hybrid/on-site), employment type,
-          experience level, and minimum salary — each facet shows live counts.
-          Two safety toggles: “Verified employers only” and “Hide flagged jobs”.
+          experience level, and minimum salary, each facet shows live counts.
+          Two safety toggles: "Verified employers only" and "Hide flagged jobs".
         </Feature>
         <Feature title="Sorting">
           Sort by relevance, newest, or salary (high→low / low→high). Salaries are
           normalized across currencies and pay periods for fair comparison.
         </Feature>
         <Feature title="Active filter chips">
-          Every applied filter appears as a removable chip; “Clear all” resets in
+          Every applied filter appears as a removable chip; "Clear all" resets in
           one click. Empty states guide the user back to results.
         </Feature>
         <Feature title="Job detail pages">
           Statically generated pages per role with full description,
           responsibilities, requirements, benefits, skills, related roles, and a
-          working “Apply” action.
+          working "Apply" action.
         </Feature>
         <Feature title="Saved jobs">
           Bookmark any role; saved jobs persist in <code className="rounded bg-muted px-1">localStorage</code>{" "}
@@ -115,7 +115,7 @@ const SECTIONS: Section[] = [
           <div className="rounded-2xl border border-warning/25 bg-warning/[0.05] p-4">
             <p className="text-sm font-semibold text-warning">Caution</p>
             <p className="mt-1 text-xs text-muted-foreground">
-              Score 22–54. Verify before applying.
+              Score 22-54. Verify before applying.
             </p>
           </div>
           <div className="rounded-2xl border border-danger/25 bg-danger/[0.05] p-4">
@@ -129,7 +129,7 @@ const SECTIONS: Section[] = [
           Crucially, the engine is <strong>explainable</strong>: each flag returns
           the exact snippet that triggered it and a plain-language reason, shown in
           the <em>Trust &amp; safety scan</em> panel on every job. High-risk roles
-          get a prominent warning and their “Apply” action is disabled.
+          get a prominent warning and their "Apply" action is disabled.
         </p>
         <ul className="mt-3 list-disc space-y-1 pl-5">
           <li>Risk badges appear on every card and detail page.</li>
@@ -145,7 +145,7 @@ const SECTIONS: Section[] = [
           </li>
           <li>
             <strong>Post a job</strong> runs the same scan live as you type and
-            blocks postings that show strong fraud signals — stopping scams at the
+            blocks postings that show strong fraud signals, stopping scams at the
             source.
           </li>
         </ul>
@@ -204,7 +204,7 @@ const SECTIONS: Section[] = [
           <li><strong>Styling:</strong> Tailwind CSS with an HSL design-token system, dark mode via <code className="rounded bg-muted px-1">next-themes</code>.</li>
           <li><strong>UI:</strong> shadcn-style primitives on Radix, Framer Motion, Lucide icons, Geist &amp; Sora fonts.</li>
           <li><strong>Data:</strong> a static, build-time JSON dataset (no runtime DB) so every deploy is fast and reliable.</li>
-          <li><strong>Detection engine:</strong> pure, isomorphic TypeScript — runs on the server (SSG), on the client (live preview), and is mirrored in Python for CI.</li>
+          <li><strong>Detection engine:</strong> pure, isomorphic TypeScript, runs on the server (SSG), on the client (live preview), and is mirrored in Python for CI.</li>
         </ul>
       </>
     ),
@@ -219,16 +219,16 @@ const SECTIONS: Section[] = [
         </p>
         <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>
-            <code className="rounded bg-muted px-1">scripts/generate_jobs.py</code> —
+            <code className="rounded bg-muted px-1">scripts/generate_jobs.py</code> -
             deterministically composes the seed dataset from curated building
             blocks.
           </li>
           <li>
-            <code className="rounded bg-muted px-1">scripts/scam_scan.py</code> — a
+            <code className="rounded bg-muted px-1">scripts/scam_scan.py</code>, a
             Python port of the detection engine (with a CLI).
           </li>
           <li>
-            <code className="rounded bg-muted px-1">scripts/validate_jobs.py</code> —
+            <code className="rounded bg-muted px-1">scripts/validate_jobs.py</code> -
             the CI quality gate: validates schema + invariants and asserts every
             verified posting is clear and every fraud demo is caught.
           </li>
@@ -284,7 +284,7 @@ export default function DocsPage() {
           Feature documentation
         </h1>
         <p className="mt-3 text-muted-foreground">
-          Everything SafeHire does, and how it&apos;s built — from the job board to
+          Everything SafeHire does, and how it&apos;s built, from the job board to
           the scam-detection engine, the API, the data pipeline, and deployment.
         </p>
       </div>

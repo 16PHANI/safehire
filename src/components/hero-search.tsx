@@ -33,7 +33,7 @@ export function HeroSearch({ initialQuery = "" }: { initialQuery?: string }) {
           <input
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="Search 30+ roles — try “Python” or “Remote”"
+            placeholder="Search 30+ roles, try Python or Remote"
             aria-label="Search jobs"
             className="h-11 w-full rounded-full border-0 bg-transparent pl-11 pr-3 text-sm outline-none placeholder:text-muted-foreground/70"
           />

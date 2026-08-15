@@ -165,7 +165,7 @@ export function ReportDialog({
                 <Input
                   id="report-email"
                   type="email"
-                  placeholder="you@example.com — only if you'd like a follow-up"
+                  placeholder="you@example.com, only if you'd like a follow-up"
                   value={email}
                   onChange={(e) => setEmail(e.target.value)}
                 />

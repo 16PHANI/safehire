@@ -41,7 +41,7 @@ export async function POST(request: Request) {
     ...parsed.data,
   };
 
-  // Audit log — surfaces in `vercel logs` / local terminal.
+  // Audit log, surfaces in `vercel logs` / local terminal.
   console.info("[safehire:report]", JSON.stringify(report));
 
   return NextResponse.json({

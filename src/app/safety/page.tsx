@@ -41,12 +41,12 @@ const RED_FLAG_ICONS: Record<string, React.ComponentType<{ className?: string; s
 const DOS = [
   "Verify the company on its official website and LinkedIn.",
   "Keep all conversation on official, company-domain email.",
-  "Ask detailed questions — real recruiters can answer them.",
+  "Ask detailed questions, real recruiters can answer them.",
   "Take your time; a real offer won't vanish in an hour.",
 ];
 
 const DONTS = [
-  "Never pay a fee to apply, train, or “reserve a seat”.",
+  "Never pay a fee to apply, train, or 'reserve a seat'.",
   "Never share bank, card, UPI, gift-card, or crypto details.",
   "Never send ID scans (SSN, Aadhaar, passport) during screening.",
   "Never deposit a check and wire part of it back.",
@@ -67,7 +67,7 @@ export default function SafetyPage() {
           </h1>
           <p className="mx-auto mt-5 max-w-xl text-pretty text-muted-foreground sm:text-lg">
             Job scams cost people hundreds of millions every year. SafeHire is
-            built to change that — every posting is scanned, every risk is
+            built to change that, every posting is scanned, every risk is
             explained, and reporting takes one tap.
           </p>
         </div>
@@ -148,7 +148,7 @@ export default function SafetyPage() {
                 <p className="mt-3 text-muted-foreground">
                   Every posting is scored by a rule engine mapped to documented
                   fraud patterns. When a signal fires, we show you the exact words
-                  that triggered it and explain why it matters — so you learn to
+                  that triggered it and explain why it matters, so you learn to
                   spot scams yourself, not just trust a label.
                 </p>
                 <ul className="mt-5 space-y-2.5">
@@ -167,7 +167,7 @@ export default function SafetyPage() {
               </div>
               <div className="rounded-3xl border border-border bg-card p-5 shadow-lift">
                 <p className="text-xs font-medium uppercase tracking-[0.16em] text-muted-foreground">
-                  Example — flagged posting
+                  Example, flagged posting
                 </p>
                 <div className="mt-3 rounded-2xl bg-muted/50 p-4 font-mono text-xs leading-relaxed text-muted-foreground">
                   &ldquo;…pay a small{" "}
@@ -247,7 +247,7 @@ export default function SafetyPage() {
             <p className="mx-auto mt-3 max-w-xl text-muted-foreground">
               Open any job and tap{" "}
               <span className="font-medium text-foreground">Report this job</span>{" "}
-              — it takes seconds and helps protect the whole community. If a
+             , it takes seconds and helps protect the whole community. If a
               recruiter asked you for money, stop all contact and report it
               immediately.
             </p>

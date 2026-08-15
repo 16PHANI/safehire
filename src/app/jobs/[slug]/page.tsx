@@ -44,7 +44,7 @@ export async function generateMetadata({
   if (!job) return { title: "Job not found" };
   return {
     title: `${job.title} at ${job.company}`,
-    description: `${job.title} — ${EMPLOYMENT_LABEL[job.employmentType]}, ${LOCATION_LABEL[job.locationType]} in ${job.location}. ${job.companyBlurb ?? ""}`.trim(),
+    description: `${job.title}, ${EMPLOYMENT_LABEL[job.employmentType]}, ${LOCATION_LABEL[job.locationType]} in ${job.location}. ${job.companyBlurb ?? ""}`.trim(),
   };
 }
 

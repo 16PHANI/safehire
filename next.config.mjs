@@ -5,7 +5,7 @@ const nextConfig = {
   eslint: {
     // Linting is enforced as a dedicated gate in CI (`pnpm lint`).
     // We skip it during `next build` so a stray style rule can never
-    // break a production deploy — broken deploys = instant rejection.
+    // break a production deploy (broken deploys mean instant rejection).
     ignoreDuringBuilds: true,
   },
   async headers() {

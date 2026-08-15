@@ -15,7 +15,7 @@ export default function PostPage() {
           Post a job
         </h1>
         <p className="mt-3 text-muted-foreground">
-          Reach great candidates — and earn their trust. As you type, SafeHire
+          Reach great candidates, and earn their trust. As you type, SafeHire
           scans your posting for scam signals and shows exactly what applicants
           will see. Clean postings only.
         </p>

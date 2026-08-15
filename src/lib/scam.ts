@@ -15,7 +15,7 @@ import type {
  * recruitment-fraud signals. Every rule maps to a documented red flag
  * from consumer-protection guidance (US FTC, LinkedIn & Indeed safety
  * centers). Unlike a black-box model, each hit returns the exact snippet
- * that triggered it and a plain-language explanation — so the job seeker
+ * that triggered it and a plain-language explanation, so the job seeker
  * learns *why* something is risky, not just that it is.
  *
  * The same rule set is mirrored in `scripts/scam_scan.py` so the data
@@ -28,7 +28,7 @@ const SEVERITY_WEIGHT: Record<ScamSeverity, number> = {
   high: 34,
 };
 
-/** Free / consumer email providers — not used by real corporate recruiters. */
+/** Free / consumer email providers, not used by real corporate recruiters. */
 const FREE_EMAIL_DOMAINS = new Set([
   "gmail.com",
   "yahoo.com",
@@ -66,7 +66,7 @@ const RULES: Rule[] = [
     category: "payment",
     label: "Asks you to pay money upfront",
     explanation:
-      "Legitimate employers never charge you to get a job. Registration, training, onboarding, or ‘starter-kit’ fees are the single clearest sign of a scam.",
+      "Legitimate employers never charge you to get a job. Registration, training, onboarding, or 'starter-kit' fees are the single clearest sign of a scam.",
     severity: "high",
     pattern:
       /\b(registration|processing|application|training|onboarding|security|refundable)\s+(fee|deposit|charge)|pay(ing)?\s+(a\s+)?(fee|deposit|money|amount|₹|rs\.?|\$)|pay\s+to\s+(start|join|apply|get\s+started)|buy\s+(your\s+own\s+)?(starter\s*kit|equipment\s+first)|purchase\s+(the\s+)?(training|kit|materials)\s+(package|first)/i,
@@ -86,7 +86,7 @@ const RULES: Rule[] = [
     category: "payment",
     label: "Fake-check / overpayment scheme",
     explanation:
-      "Being asked to deposit a check and forward part of it, or to receive an ‘overpayment’ and wire the difference, is a classic fraud. The check bounces and you owe the bank the full amount.",
+      "Being asked to deposit a check and forward part of it, or to receive an 'overpayment' and wire the difference, is a classic fraud. The check bounces and you owe the bank the full amount.",
     severity: "high",
     pattern:
       /\b(deposit\s+(the\s+)?(check|cheque)|overpayment|wire\s+(the\s+)?(money|funds|difference|remainder)|forward\s+(the\s+)?(payment|funds|money)|send\s+back\s+the\s+(rest|balance|difference))\b/i,
@@ -96,7 +96,7 @@ const RULES: Rule[] = [
     category: "identity",
     label: "Wants sensitive ID before hiring",
     explanation:
-      "Government IDs (SSN, Aadhaar, PAN, passport scans) are only needed after you accept an offer, through a secure HR system — never over email or chat during screening.",
+      "Government IDs (SSN, Aadhaar, PAN, passport scans) are only needed after you accept an offer, through a secure HR system, never over email or chat during screening.",
     severity: "high",
     pattern:
       /\b(social\s+security(\s+number)?|\bssn\b|aadha?ar(\s+(number|card))?|pan\s+card|passport\s+(number|copy|scan)|driver'?s?\s+licen[cs]e)\b/i,
@@ -116,7 +116,7 @@ const RULES: Rule[] = [
     category: "compensation",
     label: "Unrealistic pay for little work",
     explanation:
-      "Pay that is far above market for entry-level or ‘no-experience’ remote work (e.g. ‘$500/day from home’) is bait. If it sounds too good to be true, it usually is.",
+      "Pay that is far above market for entry-level or 'no-experience' remote work (e.g. '$500/day from home') is bait. If it sounds too good to be true, it usually is.",
     severity: "medium",
     pattern:
       /(\$|₹|rs\.?\s?)\s?\d{2,}[,\d]*\s*(\/|per\s+)?(day|hour|hr|week)\b[^.]{0,60}\b(no\s+experience|from\s+home|part[\s-]?time|easy|guaranteed)|earn\s+(up\s+to\s+)?(\$|₹)\s?\d{3,}[^.]{0,40}\b(from\s+home|daily|weekly)|guaranteed\s+(income|salary|earnings|\$\d)/i,
@@ -126,7 +126,7 @@ const RULES: Rule[] = [
     category: "process",
     label: "No real interview / instant offer",
     explanation:
-      "Real roles involve screening. ‘Hired on the spot’, ‘no interview needed’, or an offer within minutes of contact skips the vetting a genuine employer requires.",
+      "Real roles involve screening. 'Hired on the spot', 'no interview needed', or an offer within minutes of contact skips the vetting a genuine employer requires.",
     severity: "medium",
     pattern:
       /\b(no\s+interview(\s+(needed|required))?|hired\s+on\s+the\s+spot|instant\s+(hiring|offer|joining)|immediate\s+joining\s+without\s+interview|100%\s+(placement|guaranteed\s+job)|guaranteed\s+(placement|job\s+offer))\b/i,
@@ -136,7 +136,7 @@ const RULES: Rule[] = [
     category: "process",
     label: "Matches a known scam job type",
     explanation:
-      "Certain ‘roles’ are almost always fraudulent: reshipping/package-forwarding, money-transfer or ‘payment processing’ agents, mystery shopping with upfront funds, and pay-per-task ‘earn from home’ schemes.",
+      "Certain 'roles' are almost always fraudulent: reshipping/package-forwarding, money-transfer or 'payment processing' agents, mystery shopping with upfront funds, and pay-per-task 'earn from home' schemes.",
     severity: "medium",
     pattern:
       /\b(re-?shipp?ing|package\s+(forwarding|handling)\s+agent|money\s+(transfer|mule)\s+agent|payment\s+processing\s+agent|mystery\s+shopper|envelope\s+stuffing|(data\s+entry|task)\s+(job\s+)?with\s+daily\s+(payout|payment))\b/i,
@@ -146,7 +146,7 @@ const RULES: Rule[] = [
     category: "urgency",
     label: "High-pressure urgency",
     explanation:
-      "Artificial urgency — ‘apply within 2 hours’, ‘limited slots’, ‘reply now or lose the offer’ — is designed to stop you thinking critically. Honest employers give you time.",
+      "Artificial urgency, 'apply within 2 hours', 'limited slots', 'reply now or lose the offer', is designed to stop you thinking critically. Honest employers give you time.",
     severity: "low",
     pattern:
       /\b(apply\s+within\s+\d+\s+(hours?|hrs?|minutes?)|limited\s+(slots?|seats?)\s+(available|left)|act\s+now|hurry\s+up|don'?t\s+miss\s+(this|out)|respond\s+(immediately|asap)\s+to\s+(secure|confirm)|last\s+(date|chance)\s+to\s+apply)\b/i,
@@ -196,12 +196,12 @@ function levelFromScore(score: number): RiskLevel {
 
 function summarize(level: RiskLevel, signals: ScamSignal[]): string {
   if (level === "high-risk") {
-    return `High risk — ${signals.length} serious warning sign${
+    return `High risk, ${signals.length} serious warning sign${
       signals.length === 1 ? "" : "s"
     } detected. Do not send money or personal details.`;
   }
   if (level === "caution") {
-    return `Proceed with caution — ${signals.length} thing${
+    return `Proceed with caution, ${signals.length} thing${
       signals.length === 1 ? "" : "s"
     } to verify before you apply.`;
   }
@@ -302,7 +302,7 @@ export function assessText(input: ScanInput): ScamAssessment {
   const highs = signals.filter((s) => s.severity === "high").length;
   if (highs >= 2) score = Math.max(score, 70);
 
-  // Verified employers earned trust through manual review — soften low noise.
+  // Verified employers earned trust through manual review, soften low noise.
   if (input.verified && highs === 0) score = Math.max(0, score - 16);
 
   score = Math.min(100, score);
@@ -346,20 +346,20 @@ export interface SafetyPromise {
 /** What SafeHire (and any honest employer) will NEVER do. */
 export const SAFETY_PROMISES: SafetyPromise[] = [
   {
-    title: "We’ll never ask you to pay",
-    body: "No registration, training, onboarding, equipment, or ‘security deposit’ fees — ever. Paying to get a job is always a scam.",
+    title: "We'll never ask you to pay",
+    body: "No registration, training, onboarding, equipment, or 'security deposit' fees, ever. Paying to get a job is always a scam.",
   },
   {
-    title: "We’ll never ask for financial details",
+    title: "We'll never ask for financial details",
     body: "No bank logins, card numbers, UPI IDs, gift cards, or crypto. Payroll details are collected only after a signed offer, through official HR systems.",
   },
   {
-    title: "We’ll never rush you",
-    body: "No ‘reply in 2 hours or lose the offer’. Genuine hiring gives you time to research, ask questions, and decide.",
+    title: "We'll never rush you",
+    body: "No 'reply in 2 hours or lose the offer'. Genuine hiring gives you time to research, ask questions, and decide.",
   },
   {
     title: "We keep it on the record",
-    body: "Real recruiters use a company email and official channels — not a personal WhatsApp, Telegram, or Gmail account.",
+    body: "Real recruiters use a company email and official channels, not a personal WhatsApp, Telegram, or Gmail account.",
   },
 ];
 
@@ -374,17 +374,17 @@ export const RED_FLAGS: RedFlag[] = [
   {
     icon: "banknote",
     title: "Requests for money",
-    body: "Any fee to apply, train, or ‘reserve your seat’. Honest employers pay you — you never pay them.",
+    body: "Any fee to apply, train, or 'reserve your seat'. Honest employers pay you, you never pay them.",
   },
   {
     icon: "landmark",
     title: "Bank or payment info",
-    body: "Asking for account, card, UPI, gift-card, or crypto details before you’re hired and onboarded.",
+    body: "Asking for account, card, UPI, gift-card, or crypto details before you're hired and onboarded.",
   },
   {
     icon: "id-card",
     title: "Sensitive ID too early",
-    body: "SSN, Aadhaar, PAN, or passport scans during screening — before any real offer exists.",
+    body: "SSN, Aadhaar, PAN, or passport scans during screening, before any real offer exists.",
   },
   {
     icon: "message-circle",
@@ -394,22 +394,22 @@ export const RED_FLAGS: RedFlag[] = [
   {
     icon: "mail-warning",
     title: "Personal email domain",
-    body: "A ‘recruiter’ for a big company writing from a free Gmail/Yahoo address instead of a company domain.",
+    body: "A 'recruiter' for a big company writing from a free Gmail/Yahoo address instead of a company domain.",
   },
   {
     icon: "gauge",
     title: "Too good to be true pay",
-    body: "High pay for little or no experience, ‘earn $500/day from home’, or guaranteed income.",
+    body: "High pay for little or no experience, 'earn $500/day from home', or guaranteed income.",
   },
   {
     icon: "timer",
     title: "Artificial urgency",
-    body: "Pressure to act ‘right now’, limited-slot claims, or an offer before any interview.",
+    body: "Pressure to act 'right now', limited-slot claims, or an offer before any interview.",
   },
   {
     icon: "file-warning",
     title: "Fake checks / overpayment",
-    body: "Deposit a check and wire back part of it, or handle payments for others. The check bounces; you’re liable.",
+    body: "Deposit a check and wire back part of it, or handle payments for others. The check bounces; you're liable.",
   },
 ];
 

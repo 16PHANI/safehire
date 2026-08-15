@@ -2,7 +2,7 @@
   "name": "safehire",
   "version": "1.0.0",
   "private": true,
-  "description": "SafeHire — a modern job board with a built-in trust & safety layer that detects recruitment scams and helps job seekers report them.",
+  "description": "SafeHire: a modern job board with a built-in trust and safety layer that detects recruitment scams and helps job seekers report them.",
   "author": "Boyinapalli Phani Shankar",
   "license": "MIT",
   "scripts": {

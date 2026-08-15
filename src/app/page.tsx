@@ -19,17 +19,17 @@ const HOW_IT_WORKS = [
   {
     icon: ScanSearch,
     title: "Every posting is scanned",
-    body: "The moment a job appears, our engine checks it against 12+ documented recruitment-fraud signals — payment requests, financial-data asks, off-platform contact, and more.",
+    body: "The moment a job appears, our engine checks it against 12+ documented recruitment-fraud signals, payment requests, financial-data asks, off-platform contact, and more.",
   },
   {
     icon: ShieldCheck,
     title: "You see a clear verdict",
-    body: "Each role carries a plain-English risk badge — Verified, Caution, or High risk — with the exact evidence that triggered it, so you know why before you apply.",
+    body: "Each role carries a plain-English risk badge, Verified, Caution, or High risk, with the exact evidence that triggered it, so you know why before you apply.",
   },
   {
     icon: Flag,
     title: "Report in one tap",
-    body: "Spotted something we missed? Report it and our trust & safety team reviews it fast. If a recruiter ever asks for money, don’t pay — report it.",
+    body: "Spotted something we missed? Report it and our trust & safety team reviews it fast. If a recruiter ever asks for money, don't pay, report it.",
   },
 ];
 
@@ -72,7 +72,7 @@ export default async function HomePage({
               </h1>
               <p className="mx-auto mt-5 max-w-xl text-pretty text-base text-muted-foreground sm:text-lg">
                 SafeHire scans every job for recruitment-fraud signals and shows
-                you a clear safety verdict — so you can apply with confidence,
+                you a clear safety verdict, so you can apply with confidence,
                 never pay for a job, and report anything suspicious in one tap.
               </p>
             </div>
@@ -131,7 +131,7 @@ export default async function HomePage({
               </h2>
               <p className="mt-3 text-muted-foreground">
                 Most job boards leave you to spot scams alone. SafeHire does the
-                checking for you — automatically, transparently, on every single
+                checking for you, automatically, transparently, on every single
                 posting.
               </p>
             </div>
@@ -163,7 +163,7 @@ export default async function HomePage({
             Open roles
           </h2>
           <p className="text-muted-foreground">
-            {stats.total} opportunities across {stats.categories} categories —
+            {stats.total} opportunities across {stats.categories} categories -
             each one scanned for your safety.
           </p>
         </div>

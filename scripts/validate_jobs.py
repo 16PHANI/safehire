@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-validate_jobs.py — CI quality gate for the SafeHire dataset.
+validate_jobs.py, CI quality gate for the SafeHire dataset.
 
 Validates src/data/jobs.json against the schema and a set of business
 invariants, then runs the shared scam-detection engine to assert that:
@@ -109,7 +109,7 @@ def main() -> int:
             if result["level"] != "clear":
                 errors.append(
                     f"{where}: verified posting flagged as '{result['level']}' "
-                    f"(score {result['score']}) — signals: "
+                    f"(score {result['score']}), signals: "
                     f"{[s['id'] for s in result['signals']]}"
                 )
         else:

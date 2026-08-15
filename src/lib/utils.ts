@@ -6,7 +6,7 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-/** Format a compact salary range, e.g. "₹18L–28L / yr" or "$120k–160k / yr". */
+/** Format a compact salary range, e.g. "₹18L-28L / yr" or "$120k-160k / yr". */
 export function formatSalary(
   min?: number,
   max?: number,
@@ -33,7 +33,7 @@ export function formatSalary(
   const per = period === "year" ? "yr" : period === "month" ? "mo" : "hr";
   const range =
     min && max
-      ? `${compact(min)}–${compact(max)}`
+      ? `${compact(min)}-${compact(max)}`
       : compact((min ?? max) as number);
 
   return `${symbol}${range} / ${per}`;
@@ -60,7 +60,7 @@ export function timeAgo(iso: string, now: Date = new Date()): string {
   return `${Math.floor(months / 12)}y ago`;
 }
 
-/** Deterministic hue from a string — used for company avatar colors. */
+/** Deterministic hue from a string, used for company avatar colors. */
 export function hueFromString(str: string): number {
   let hash = 0;
   for (let i = 0; i < str.length; i++) {

@@ -84,7 +84,7 @@ export interface ScamSignal {
 export type RiskLevel = "clear" | "caution" | "high-risk";
 
 export interface ScamAssessment {
-  score: number; // 0–100 (higher = riskier)
+  score: number; // 0-100 (higher = riskier)
   level: RiskLevel;
   signals: ScamSignal[];
   /** One-line human summary. */

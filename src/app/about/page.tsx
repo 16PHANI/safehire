@@ -8,7 +8,7 @@ import { getStats } from "@/lib/jobs";
 export const metadata: Metadata = {
   title: "About",
   description:
-    "About SafeHire — why a trust-first job board matters, and how this project is built.",
+    "About SafeHire, why a trust-first job board matters, and how this project is built.",
 };
 
 const STACK = [
@@ -40,23 +40,23 @@ export default function AboutPage() {
         <div className="mt-6 space-y-4 text-foreground/85">
           <p>
             Job scams are an epidemic. People lose hundreds of millions of dollars
-            a year to fake recruiters who ask for “registration fees”, bank
-            details, or ID documents — and the platforms they use rarely warn them
+            a year to fake recruiters who ask for "registration fees", bank
+            details, or ID documents, and the platforms they use rarely warn them
             in time.
           </p>
           <p>
             <strong>SafeHire</strong> flips that. It&apos;s a fully-featured job
-            board — search, filters, detail pages, saved jobs, employer posting —
+            board, search, filters, detail pages, saved jobs, employer posting -
             with a trust &amp; safety engine wired into its core. Every one of the{" "}
             {stats.total} postings is scanned for recruitment-fraud signals, given
             a clear risk verdict, and made reportable in one tap.
           </p>
           <p>
             The guiding principle came from a simple, human observation: the best
-            feature a job board can offer isn&apos;t another filter — it&apos;s
+            feature a job board can offer isn&apos;t another filter, it&apos;s
             protecting the person on the other side of the screen. So if a
             recruiter ever asks you for money, SafeHire&apos;s answer is
-            unambiguous: <strong>don&apos;t pay — report it.</strong>
+            unambiguous: <strong>don&apos;t pay, report it.</strong>
           </p>
         </div>
       </Reveal>

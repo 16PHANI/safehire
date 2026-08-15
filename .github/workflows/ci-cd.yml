@@ -23,7 +23,7 @@ jobs:
 
       - name: Setup pnpm
         # Version is read from the "packageManager" field in package.json
-        # (pnpm@9.12.0). Do not also set "version:" here — specifying it in
+        # (pnpm@9.12.0). Do not also set "version:" here, because specifying it in
         # both places makes action-setup fail with ERR_PNPM_BAD_PM_VERSION.
         uses: pnpm/action-setup@v4
 
@@ -41,7 +41,7 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Unit tests — scam engine & dataset (Python)
+      - name: Unit tests (scam engine and dataset, Python)
         run: python scripts/test_scam.py
 
       - name: Validate job dataset (Python quality gate)

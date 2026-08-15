@@ -121,12 +121,12 @@ export function PostJobForm() {
             <div>
               <p className="font-medium">
                 {submitted === "ok"
-                  ? "Passed the safety check — ready to publish"
-                  : "Blocked — please fix the flagged issues"}
+                  ? "Passed the safety check, ready to publish"
+                  : "Blocked, please fix the flagged issues"}
               </p>
               <p className="text-sm text-muted-foreground">
                 {submitted === "ok"
-                  ? "This is a portfolio demo, so nothing is stored — but your posting cleared every fraud signal and would go live."
+                  ? "This is a portfolio demo, so nothing is stored, but your posting cleared every fraud signal and would go live."
                   : "SafeHire won't publish postings that show strong scam signals. Resolve the items in the safety preview and try again."}
               </p>
             </div>
@@ -400,7 +400,7 @@ export function PostJobForm() {
         ) : (
           <div className="rounded-3xl border border-dashed border-border bg-muted/30 p-6 text-center text-sm text-muted-foreground">
             Start filling in the role and we&apos;ll scan it for scam signals in
-            real time — exactly what applicants will see before they apply.
+            real time, exactly what applicants will see before they apply.
           </div>
         )}
         <p className="mt-3 px-1 text-xs text-muted-foreground">

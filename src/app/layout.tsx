@@ -25,7 +25,7 @@ const siteUrl =
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: {
-    default: "SafeHire — Jobs you can trust",
+    default: "SafeHire, Jobs you can trust",
     template: "%s · SafeHire",
   },
   description:
@@ -43,14 +43,14 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: siteUrl,
-    title: "SafeHire — Jobs you can trust",
+    title: "SafeHire, Jobs you can trust",
     description:
       "The job board that scans every posting for recruitment-fraud signals, so you can apply with confidence.",
     siteName: "SafeHire",
   },
   twitter: {
     card: "summary_large_image",
-    title: "SafeHire — Jobs you can trust",
+    title: "SafeHire, Jobs you can trust",
     description:
       "The job board that scans every posting for recruitment-fraud signals.",
   },

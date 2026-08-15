@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-scam_scan.py — Python port of the SafeHire scam-detection engine.
+scam_scan.py, Python port of the SafeHire scam-detection engine.
 
 Mirrors ``src/lib/scam.ts`` so the data pipeline and CI can score postings
 with the same rules that run in the browser. Rule-based and fully
@@ -64,7 +64,7 @@ RULES = [
          r"|forward\s+(the\s+)?(payment|funds|money)|send\s+back\s+the\s+(rest|balance|difference))\b"),
     Rule("sensitive-id", "identity", "Wants sensitive ID before hiring",
          "Government IDs (SSN, Aadhaar, PAN, passport scans) are only needed after you accept "
-         "an offer, through secure HR systems — never during screening.", "high",
+         "an offer, through secure HR systems, never during screening.", "high",
          r"\b(social\s+security(\s+number)?|\bssn\b|aadha?ar(\s+(number|card))?|pan\s+card"
          r"|passport\s+(number|copy|scan)|driver'?s?\s+licen[cs]e)\b"),
     Rule("off-platform", "contact", "Pushes you to WhatsApp / Telegram",

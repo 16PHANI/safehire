@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-generate_jobs.py — SafeHire seed-data pipeline.
+generate_jobs.py, SafeHire seed-data pipeline.
 
 Deterministically composes a realistic job dataset from curated building
 blocks (companies, role templates, locations, benefits) and writes
@@ -118,7 +118,7 @@ ROLES = [
                  "Write clean, well-tested code and participate in code reviews.",
                  "Work with SQL databases and data-processing scripts.",
                  "Help automate workflows and improve developer experience."],
-        "req": ["0–2 years of experience; strong fundamentals in Python and data structures.",
+        "req": ["0-2 years of experience; strong fundamentals in Python and data structures.",
                 "Familiarity with SQL and version control (Git).",
                 "Eagerness to learn and a careful, detail-oriented approach."],
         "nice": ["Internship or project experience with FastAPI/Django", "Basic knowledge of Docker"],
@@ -250,7 +250,7 @@ ROLES = [
     },
     {
         "title": "Product Manager", "category": "Product", "level": "senior",
-        "summary": "own a product area end to end — strategy, discovery, delivery and impact.",
+        "summary": "own a product area end to end, strategy, discovery, delivery and impact.",
         "skills": ["Product Strategy", "Discovery", "Roadmapping", "Analytics", "Stakeholder Mgmt"],
         "resp": ["Set vision and strategy for your area and align stakeholders.",
                  "Run discovery, prioritize ruthlessly, and ship outcomes.",
@@ -267,7 +267,7 @@ ROLES = [
         "resp": ["Support discovery, specs and delivery for your squad.",
                  "Dig into data to inform decisions.",
                  "Coordinate across design and engineering."],
-        "req": ["0–2 years experience; sharp thinking and strong communication.",
+        "req": ["0-2 years experience; sharp thinking and strong communication.",
                 "Curiosity, ownership, and comfort with ambiguity."],
         "nice": ["Internship in product/consulting", "Basic SQL"],
         "salary": {"USD": (85000, 115000), "INR": (1200000, 2000000)},
@@ -315,7 +315,7 @@ ROLES = [
         "resp": ["Research accounts and run thoughtful outbound.",
                  "Book qualified meetings for AEs.",
                  "Iterate on messaging with data."],
-        "req": ["0–2 years experience; hungry, coachable, and articulate.",
+        "req": ["0-2 years experience; hungry, coachable, and articulate.",
                 "Strong written and verbal communication."],
         "nice": ["Prior SDR/BDR internship", "Interest in tech"],
         "salary": {"USD": (60000, 85000), "INR": (700000, 1400000)},
@@ -421,38 +421,38 @@ ROLES = [
 # Pairings: (company_index, role_index, location_pool, employment_type_override, location_type)
 # Curated for a realistic spread across categories, seniorities and geographies.
 PAIRINGS = [
-    (0, 0, "global", None, "remote"),     # Northwind — Sr Frontend
-    (0, 4, "global", None, "hybrid"),     # Northwind — DevOps/SRE
-    (1, 3, "global", None, "hybrid"),     # Lumen — Staff Engineer
-    (1, 1, "global", None, "remote"),     # Lumen — Backend Node
-    (2, 8, "global", None, "hybrid"),     # Cadence — Data Scientist
-    (2, 12, "global", None, "onsite"),    # Cadence — UX Researcher
-    (3, 5, "global", None, "remote"),     # Fernweh — Mobile RN
-    (3, 16, "global", None, "remote"),    # Fernweh — Content Strategist
-    (4, 1, "india", None, "hybrid"),      # Orbital Pay — Backend (India)
-    (4, 23, "global", None, "remote"),    # Orbital Pay — Financial Analyst
-    (5, 7, "global", None, "remote"),     # Verdant AI — ML Engineer
-    (5, 10, "global", None, "remote"),    # Verdant AI — Data Analyst
-    (6, 2, "india", None, "onsite"),      # Bharat Kirana — Junior Python Dev (Hyderabad)
-    (6, 21, "india", None, "hybrid"),     # Bharat Kirana — Operations Analyst
-    (7, 0, "global", None, "remote"),     # Tidal — Sr Frontend
-    (7, 13, "global", None, "hybrid"),    # Tidal — Product Manager
-    (8, 9, "global", None, "remote"),     # Meridian — Data Engineer
-    (8, 25, "global", None, "remote"),    # Meridian — Technical PM
-    (9, 11, "global", None, "remote"),    # Quill — Sr Product Designer
-    (9, 26, "global", None, "remote"),    # Quill — SEO Specialist
-    (10, 4, "global", None, "hybrid"),    # Solaris — DevOps/SRE
-    (10, 21, "global", None, "hybrid"),   # Solaris — Operations Analyst
-    (11, 24, "global", None, "remote"),   # Kettle — Brand & Visual Designer (role idx 24)
-    (11, 14, "global", None, "remote"),   # Kettle — Associate PM
-    (12, 23, "india", None, "hybrid"),    # Harbor — Financial Analyst (India)
-    (12, 17, "global", None, "remote"),   # Harbor — Account Executive
-    (13, 22, "global", None, "hybrid"),   # Peppermint — People Ops Manager
-    (13, 19, "global", None, "remote"),   # Peppermint — Customer Success Manager
-    (1, 6, "india", "full-time", "hybrid"),  # Lumen — QA Automation (India)
-    (2, 20, "global", None, "remote"),    # Cadence — Support Specialist
-    (5, 15, "global", None, "remote"),    # Verdant — Growth Marketing
-    (0, 18, "india", None, "onsite"),     # Northwind — SDR (India)
+    (0, 0, "global", None, "remote"),     # Northwind, Sr Frontend
+    (0, 4, "global", None, "hybrid"),     # Northwind, DevOps/SRE
+    (1, 3, "global", None, "hybrid"),     # Lumen, Staff Engineer
+    (1, 1, "global", None, "remote"),     # Lumen, Backend Node
+    (2, 8, "global", None, "hybrid"),     # Cadence, Data Scientist
+    (2, 12, "global", None, "onsite"),    # Cadence, UX Researcher
+    (3, 5, "global", None, "remote"),     # Fernweh, Mobile RN
+    (3, 16, "global", None, "remote"),    # Fernweh, Content Strategist
+    (4, 1, "india", None, "hybrid"),      # Orbital Pay, Backend (India)
+    (4, 23, "global", None, "remote"),    # Orbital Pay, Financial Analyst
+    (5, 7, "global", None, "remote"),     # Verdant AI, ML Engineer
+    (5, 10, "global", None, "remote"),    # Verdant AI, Data Analyst
+    (6, 2, "india", None, "onsite"),      # Bharat Kirana, Junior Python Dev (Hyderabad)
+    (6, 21, "india", None, "hybrid"),     # Bharat Kirana, Operations Analyst
+    (7, 0, "global", None, "remote"),     # Tidal, Sr Frontend
+    (7, 13, "global", None, "hybrid"),    # Tidal, Product Manager
+    (8, 9, "global", None, "remote"),     # Meridian, Data Engineer
+    (8, 25, "global", None, "remote"),    # Meridian, Technical PM
+    (9, 11, "global", None, "remote"),    # Quill, Sr Product Designer
+    (9, 26, "global", None, "remote"),    # Quill, SEO Specialist
+    (10, 4, "global", None, "hybrid"),    # Solaris, DevOps/SRE
+    (10, 21, "global", None, "hybrid"),   # Solaris, Operations Analyst
+    (11, 24, "global", None, "remote"),   # Kettle, Brand & Visual Designer (role idx 24)
+    (11, 14, "global", None, "remote"),   # Kettle, Associate PM
+    (12, 23, "india", None, "hybrid"),    # Harbor, Financial Analyst (India)
+    (12, 17, "global", None, "remote"),   # Harbor, Account Executive
+    (13, 22, "global", None, "hybrid"),   # Peppermint, People Ops Manager
+    (13, 19, "global", None, "remote"),   # Peppermint, Customer Success Manager
+    (1, 6, "india", "full-time", "hybrid"),  # Lumen, QA Automation (India)
+    (2, 20, "global", None, "remote"),    # Cadence, Support Specialist
+    (5, 15, "global", None, "remote"),    # Verdant, Growth Marketing
+    (0, 18, "india", None, "onsite"),     # Northwind, SDR (India)
 ]
 
 # The three fraudulent demo postings (verified=False). These exist purely to
@@ -460,7 +460,7 @@ PAIRINGS = [
 SCAM_POSTINGS = [
     {
         "id": "job-scam-1",
-        "title": "Work-From-Home Data Entry — Earn ₹5000/day (No Experience!)",
+        "title": "Work-From-Home Data Entry, Earn ₹5000/day (No Experience!)",
         "company": "Global Staffing Solutions",
         "companyDomain": None,
         "companyBlurb": "Immediate openings for online data entry operators across India.",
@@ -471,7 +471,7 @@ SCAM_POSTINGS = [
         "category": "Operations",
         "salaryMin": 120000, "salaryMax": 150000, "salaryCurrency": "INR", "salaryPeriod": "month",
         "description": ("URGENT hiring! Simple online data entry job you can do from home in your free time. "
-                        "No experience required and no interview needed — you are hired on the spot. "
+                        "No experience required and no interview needed, you are hired on the spot. "
                         "A small refundable registration fee of ₹1500 is required to activate your account and "
                         "send your starter kit. Limited slots available, so apply within 24 hours! "
                         "Guaranteed income every week."),
@@ -512,7 +512,7 @@ SCAM_POSTINGS = [
     },
     {
         "id": "job-scam-3",
-        "title": "Marketing Assistant — Immediate Start!!!",
+        "title": "Marketing Assistant, Immediate Start!!!",
         "company": "BrightFuture Media",
         "companyDomain": "brightfuture-media.co",
         "companyBlurb": "Fast-growing media agency hiring marketing assistants now.",
@@ -523,7 +523,7 @@ SCAM_POSTINGS = [
         "category": "Marketing",
         "salaryMin": 900, "salaryMax": 1200, "salaryCurrency": "USD", "salaryPeriod": "hour",
         "description": ("Congratulations, you are pre-selected! Earn $1000 per day from home, part-time, with "
-                        "no experience. There is no interview — respond ASAP to secure your position before "
+                        "no experience. There is no interview, respond ASAP to secure your position before "
                         "slots run out. To confirm your onboarding, purchase the training package first and "
                         "message us on Telegram for next steps."),
         "responsibilities": ["Like and share social media posts.",
@@ -617,7 +617,7 @@ def build() -> list[dict]:
         sp.setdefault("featured", False)
         jobs.append(sp)
 
-    # Drop keys whose value is None so the JSON contains no nulls — this keeps
+    # Drop keys whose value is None so the JSON contains no nulls, this keeps
     # the TypeScript types clean (optional string fields, never `string | null`).
     return [{k: v for k, v in job.items() if v is not None} for job in jobs]
 
