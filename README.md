@@ -186,10 +186,11 @@ The assignment’s intended path is **deploy via the CI/CD pipeline**. `.github/
    cat .vercel/project.json   # shows "orgId" and "projectId"
    ```
 2. **Create a Vercel token:** Vercel → Account Settings → Tokens.
-3. **Add three GitHub repository secrets** (Repo → Settings → Secrets and variables → Actions):
+3. **Add three GitHub repository secrets** (Repo → Settings → Secrets and variables → Actions → *Secrets*):
    - `VERCEL_TOKEN`
    - `VERCEL_ORG_ID`
    - `VERCEL_PROJECT_ID`
+4. **Enable the deploy job**: add a repository *variable* (same page → *Variables* tab) `DEPLOY_VIA_ACTIONS` = `true`. (The deploy job is opt-in so CI stays green when you use the Git integration instead.)
 
 Now every push to `main` runs CI and, on success, deploys to production automatically.
 
