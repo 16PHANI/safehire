@@ -1,0 +1,1713 @@
+[
+  {
+    "id": "job-001",
+    "slug": "senior-frontend-engineer-at-northwind-labs",
+    "title": "Senior Frontend Engineer",
+    "company": "Northwind Labs",
+    "companyDomain": "northwindlabs.com",
+    "companyBlurb": "A developer-tools company building the observability layer for modern data teams.",
+    "location": "Remote (Global)",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "senior",
+    "category": "Engineering",
+    "salaryMin": 150000,
+    "salaryMax": 195000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-15",
+    "description": "Northwind Labs is hiring a Senior Frontend Engineer. A developer-tools company building the observability layer for modern data teams. As our Senior Frontend Engineer, you will own the design system and the most-used surfaces of our product, partnering closely with design to ship interfaces that feel effortless. This is a full time, remote role based in Remote (Global). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Lead frontend architecture for core product areas and mentor other engineers.",
+      "Build accessible, performant UI with React, TypeScript and Next.js.",
+      "Partner with design to evolve our component library and design tokens.",
+      "Set the bar for testing, performance budgets, and code quality."
+    ],
+    "requirements": [
+      "5+ years building production web apps with React and TypeScript.",
+      "Deep understanding of browser performance, accessibility (WCAG) and state management.",
+      "Experience owning features end to end, from spec to rollout."
+    ],
+    "niceToHave": [
+      "Experience with design systems at scale",
+      "Contributions to open source"
+    ],
+    "benefits": [
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave"
+    ],
+    "skills": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "Accessibility",
+      "Design Systems",
+      "Testing"
+    ],
+    "contactEmail": "talent@northwindlabs.com",
+    "verified": true,
+    "featured": true
+  },
+  {
+    "id": "job-002",
+    "slug": "devops-site-reliability-engineer-at-northwind-labs",
+    "title": "DevOps / Site Reliability Engineer",
+    "company": "Northwind Labs",
+    "companyDomain": "northwindlabs.com",
+    "companyBlurb": "A developer-tools company building the observability layer for modern data teams.",
+    "location": "Berlin, Germany",
+    "locationType": "hybrid",
+    "employmentType": "full-time",
+    "experienceLevel": "senior",
+    "category": "Engineering",
+    "salaryMin": 144000,
+    "salaryMax": 189000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-13",
+    "description": "Northwind Labs is hiring a DevOps / Site Reliability Engineer. A developer-tools company building the observability layer for modern data teams. As our DevOps / Site Reliability Engineer, you will keep our platform fast, secure and reliable through great tooling and automation. This is a full time, hybrid role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Own infrastructure-as-code, CI/CD pipelines and release automation.",
+      "Improve observability, on-call, and incident response.",
+      "Harden security posture and manage cost/performance trade-offs.",
+      "Partner with product teams to make the paved road delightful."
+    ],
+    "requirements": [
+      "4+ years in DevOps/SRE roles running production Kubernetes.",
+      "Strong with Terraform, AWS/GCP and CI/CD systems.",
+      "Calm, systematic approach to incidents and reliability."
+    ],
+    "niceToHave": [
+      "Experience with GitHub Actions at scale",
+      "Security certifications"
+    ],
+    "benefits": [
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend"
+    ],
+    "skills": [
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "CI/CD",
+      "Observability",
+      "Linux"
+    ],
+    "contactEmail": "talent@northwindlabs.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-003",
+    "slug": "staff-software-engineer-at-lumen-systems",
+    "title": "Staff Software Engineer",
+    "company": "Lumen Systems",
+    "companyDomain": "lumensystems.io",
+    "companyBlurb": "Cloud infrastructure that makes running secure, global services boringly reliable.",
+    "location": "Remote (Global)",
+    "locationType": "hybrid",
+    "employmentType": "full-time",
+    "experienceLevel": "lead",
+    "category": "Engineering",
+    "salaryMin": 211000,
+    "salaryMax": 281000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-10",
+    "description": "Lumen Systems is hiring a Staff Software Engineer. Cloud infrastructure that makes running secure, global services boringly reliable. As our Staff Software Engineer, you will act as a technical anchor across teams, shaping architecture and raising the engineering bar org-wide. This is a full time, hybrid role based in Remote (Global). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Drive cross-team technical strategy and high-impact architecture decisions.",
+      "Lead design reviews and mentor senior engineers.",
+      "Identify and remove systemic reliability and scalability bottlenecks.",
+      "Partner with product and leadership on technical roadmaps."
+    ],
+    "requirements": [
+      "8+ years of experience, including senior/staff-level scope.",
+      "Track record designing distributed systems that scale.",
+      "Excellent written communication and influence without authority."
+    ],
+    "niceToHave": [
+      "Experience in high-availability payments or infra",
+      "Public talks or writing"
+    ],
+    "benefits": [
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites"
+    ],
+    "skills": [
+      "Distributed Systems",
+      "Go",
+      "Kubernetes",
+      "System Design",
+      "Mentorship"
+    ],
+    "contactEmail": "talent@lumensystems.io",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-004",
+    "slug": "backend-engineer-node-js-at-lumen-systems",
+    "title": "Backend Engineer (Node.js)",
+    "company": "Lumen Systems",
+    "companyDomain": "lumensystems.io",
+    "companyBlurb": "Cloud infrastructure that makes running secure, global services boringly reliable.",
+    "location": "Berlin, Germany",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Engineering",
+    "salaryMin": 125000,
+    "salaryMax": 165000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-08",
+    "description": "Lumen Systems is hiring a Backend Engineer (Node.js). Cloud infrastructure that makes running secure, global services boringly reliable. As our Backend Engineer (Node.js), you will design and operate the services and APIs that power our platform at scale. This is a full time, remote role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Design, build and operate reliable backend services and APIs.",
+      "Model data and evolve our PostgreSQL schema safely.",
+      "Instrument services for observability and own them in production.",
+      "Collaborate on API contracts with frontend and mobile teams."
+    ],
+    "requirements": [
+      "3+ years building backend services in Node.js/TypeScript.",
+      "Solid grasp of relational databases, queues, and API design.",
+      "Comfortable with cloud infra (AWS/GCP) and containers."
+    ],
+    "niceToHave": [
+      "Experience with event-driven architectures",
+      "Exposure to Kubernetes"
+    ],
+    "benefits": [
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites",
+      "Wellness and mental-health support"
+    ],
+    "skills": [
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "REST",
+      "AWS",
+      "Docker"
+    ],
+    "contactEmail": "talent@lumensystems.io",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-005",
+    "slug": "data-scientist-at-cadence-health",
+    "title": "Data Scientist",
+    "company": "Cadence Health",
+    "companyDomain": "cadencehealth.com",
+    "companyBlurb": "Digital health platform helping clinics deliver proactive, personalized care.",
+    "location": "Remote (Global)",
+    "locationType": "hybrid",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Data & AI",
+    "salaryMin": 122000,
+    "salaryMax": 162000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-05",
+    "description": "Cadence Health is hiring a Data Scientist. Digital health platform helping clinics deliver proactive, personalized care. As our Data Scientist, you will turn data into decisions that move the business. This is a full time, hybrid role based in Remote (Global). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Design experiments and analyses that answer real product questions.",
+      "Build models and dashboards that stakeholders actually use.",
+      "Communicate findings clearly to non-technical partners."
+    ],
+    "requirements": [
+      "3+ years in data science or analytics.",
+      "Fluency in SQL and Python, and sound statistical reasoning."
+    ],
+    "niceToHave": [
+      "Causal inference experience",
+      "Domain expertise in fintech or health"
+    ],
+    "benefits": [
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites",
+      "Wellness and mental-health support",
+      "Paid volunteering days"
+    ],
+    "skills": [
+      "Python",
+      "SQL",
+      "Statistics",
+      "Experimentation",
+      "Pandas",
+      "Visualization"
+    ],
+    "contactEmail": "talent@cadencehealth.com",
+    "verified": true,
+    "featured": true
+  },
+  {
+    "id": "job-006",
+    "slug": "ux-researcher-at-cadence-health",
+    "title": "UX Researcher",
+    "company": "Cadence Health",
+    "companyDomain": "cadencehealth.com",
+    "companyBlurb": "Digital health platform helping clinics deliver proactive, personalized care.",
+    "location": "Berlin, Germany",
+    "locationType": "onsite",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Design",
+    "salaryMin": 116000,
+    "salaryMax": 151000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-03",
+    "description": "Cadence Health is hiring a UX Researcher. Digital health platform helping clinics deliver proactive, personalized care. As our UX Researcher, you will make sure we build the right thing by deeply understanding our users. This is a full time, onsite role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Plan and run qualitative and quantitative research.",
+      "Translate findings into crisp, actionable insight.",
+      "Champion the user across product and design."
+    ],
+    "requirements": [
+      "3+ years in UX/product research.",
+      "Strong toolkit across generative and evaluative methods."
+    ],
+    "niceToHave": [
+      "Experience in regulated domains",
+      "Basic data analysis skills"
+    ],
+    "benefits": [
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites",
+      "Wellness and mental-health support",
+      "Paid volunteering days",
+      "Relocation assistance"
+    ],
+    "skills": [
+      "User Research",
+      "Interviews",
+      "Usability Testing",
+      "Surveys",
+      "Synthesis"
+    ],
+    "contactEmail": "talent@cadencehealth.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-007",
+    "slug": "mobile-engineer-react-native-at-fernweh-travel",
+    "title": "Mobile Engineer (React Native)",
+    "company": "Fernweh Travel",
+    "companyDomain": "fernweh.travel",
+    "companyBlurb": "A modern travel marketplace connecting curious travellers with local experiences.",
+    "location": "Remote (Global)",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Engineering",
+    "salaryMin": 118000,
+    "salaryMax": 158000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-31",
+    "description": "Fernweh Travel is hiring a Mobile Engineer (React Native). A modern travel marketplace connecting curious travellers with local experiences. As our Mobile Engineer (React Native), you will craft a delightful, reliable mobile experience used by hundreds of thousands of people. This is a full time, remote role based in Remote (Global). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Build and ship features across iOS and Android with React Native.",
+      "Own performance, offline behaviour and app-store releases.",
+      "Collaborate with design on fluid, native-feeling interactions."
+    ],
+    "requirements": [
+      "3+ years shipping React Native (or native) apps to production.",
+      "Comfort with native modules, app-store processes and profiling."
+    ],
+    "niceToHave": [
+      "Swift/Kotlin experience",
+      "Animation/gestures expertise"
+    ],
+    "benefits": [
+      "Quarterly team offsites",
+      "Wellness and mental-health support",
+      "Paid volunteering days",
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents"
+    ],
+    "skills": [
+      "React Native",
+      "TypeScript",
+      "iOS",
+      "Android",
+      "Expo",
+      "Testing"
+    ],
+    "contactEmail": "talent@fernweh.travel",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-008",
+    "slug": "content-strategist-at-fernweh-travel",
+    "title": "Content Strategist",
+    "company": "Fernweh Travel",
+    "companyDomain": "fernweh.travel",
+    "companyBlurb": "A modern travel marketplace connecting curious travellers with local experiences.",
+    "location": "Berlin, Germany",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Marketing",
+    "salaryMin": 85000,
+    "salaryMax": 115000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-29",
+    "description": "Fernweh Travel is hiring a Content Strategist. A modern travel marketplace connecting curious travellers with local experiences. As our Content Strategist, you will build a content engine that earns trust and drives demand. This is a full time, remote role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Own the content roadmap and editorial standards.",
+      "Produce and commission high-quality, useful content.",
+      "Measure what works and double down."
+    ],
+    "requirements": [
+      "3+ years in content marketing or editorial.",
+      "Excellent writing and a strategic, data-aware mindset."
+    ],
+    "niceToHave": [
+      "Technical writing chops",
+      "Design literacy"
+    ],
+    "benefits": [
+      "Wellness and mental-health support",
+      "Paid volunteering days",
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours"
+    ],
+    "skills": [
+      "Content Strategy",
+      "SEO",
+      "Editing",
+      "Storytelling",
+      "Analytics"
+    ],
+    "contactEmail": "talent@fernweh.travel",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-009",
+    "slug": "backend-engineer-node-js-at-orbital-pay",
+    "title": "Backend Engineer (Node.js)",
+    "company": "Orbital Pay",
+    "companyDomain": "orbitalpay.com",
+    "companyBlurb": "Payments infrastructure for cross-border commerce across emerging markets.",
+    "location": "Gurugram, India",
+    "locationType": "hybrid",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Engineering",
+    "salaryMin": 2280000,
+    "salaryMax": 3680000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-26",
+    "description": "Orbital Pay is hiring a Backend Engineer (Node.js). Payments infrastructure for cross-border commerce across emerging markets. As our Backend Engineer (Node.js), you will design and operate the services and APIs that power our platform at scale. This is a full time, hybrid role based in Gurugram, India. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Design, build and operate reliable backend services and APIs.",
+      "Model data and evolve our PostgreSQL schema safely.",
+      "Instrument services for observability and own them in production.",
+      "Collaborate on API contracts with frontend and mobile teams."
+    ],
+    "requirements": [
+      "3+ years building backend services in Node.js/TypeScript.",
+      "Solid grasp of relational databases, queues, and API design.",
+      "Comfortable with cloud infra (AWS/GCP) and containers."
+    ],
+    "niceToHave": [
+      "Experience with event-driven architectures",
+      "Exposure to Kubernetes"
+    ],
+    "benefits": [
+      "Paid volunteering days",
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget"
+    ],
+    "skills": [
+      "Node.js",
+      "TypeScript",
+      "PostgreSQL",
+      "REST",
+      "AWS",
+      "Docker"
+    ],
+    "contactEmail": "talent@orbitalpay.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-010",
+    "slug": "financial-analyst-at-orbital-pay",
+    "title": "Financial Analyst",
+    "company": "Orbital Pay",
+    "companyDomain": "orbitalpay.com",
+    "companyBlurb": "Payments infrastructure for cross-border commerce across emerging markets.",
+    "location": "Berlin, Germany",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Finance",
+    "salaryMin": 91000,
+    "salaryMax": 126000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-24",
+    "description": "Orbital Pay is hiring a Financial Analyst. Payments infrastructure for cross-border commerce across emerging markets. As our Financial Analyst, you will be the analytical engine behind smart financial decisions. This is a full time, remote role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Build and maintain financial models and forecasts.",
+      "Partner with leaders on budgets and business cases.",
+      "Turn numbers into clear recommendations."
+    ],
+    "requirements": [
+      "3+ years in FP&A, banking or corporate finance.",
+      "Excellent modeling skills and business judgment."
+    ],
+    "niceToHave": [
+      "SQL for self-serve analysis",
+      "SaaS metrics expertise"
+    ],
+    "benefits": [
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs"
+    ],
+    "skills": [
+      "FP&A",
+      "Modeling",
+      "Excel",
+      "SQL",
+      "Forecasting"
+    ],
+    "contactEmail": "talent@orbitalpay.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-011",
+    "slug": "machine-learning-engineer-at-verdant-ai",
+    "title": "Machine Learning Engineer",
+    "company": "Verdant AI",
+    "companyDomain": "verdant.ai",
+    "companyBlurb": "Applied-AI studio building climate-intelligence products for enterprise.",
+    "location": "Remote (Global)",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "senior",
+    "category": "Data & AI",
+    "salaryMin": 165000,
+    "salaryMax": 215000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-21",
+    "description": "Verdant AI is hiring a Machine Learning Engineer. Applied-AI studio building climate-intelligence products for enterprise. As our Machine Learning Engineer, you will take models from notebook to production and make them genuinely useful. This is a full time, remote role based in Remote (Global). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Design, train and deploy ML models that ship in the product.",
+      "Build robust data and evaluation pipelines.",
+      "Collaborate with product to frame problems and measure impact."
+    ],
+    "requirements": [
+      "4+ years applying ML to real products.",
+      "Strong Python, solid ML fundamentals, and production experience."
+    ],
+    "niceToHave": [
+      "Experience with LLMs / retrieval systems",
+      "Publications or Kaggle results"
+    ],
+    "benefits": [
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave"
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "MLOps",
+      "SQL",
+      "AWS",
+      "LLMs"
+    ],
+    "contactEmail": "talent@verdant.ai",
+    "verified": true,
+    "featured": true
+  },
+  {
+    "id": "job-012",
+    "slug": "data-analyst-at-verdant-ai",
+    "title": "Data Analyst",
+    "company": "Verdant AI",
+    "companyDomain": "verdant.ai",
+    "companyBlurb": "Applied-AI studio building climate-intelligence products for enterprise.",
+    "location": "Berlin, Germany",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "entry",
+    "category": "Data & AI",
+    "salaryMin": 72000,
+    "salaryMax": 97000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-19",
+    "description": "Verdant AI is hiring a Data Analyst. Applied-AI studio building climate-intelligence products for enterprise. As our Data Analyst, you will help teams across the company make sense of their numbers. This is a full time, remote role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Answer stakeholder questions with clear, trustworthy analysis.",
+      "Build and maintain dashboards and reporting.",
+      "Spot trends and surface insights proactively."
+    ],
+    "requirements": [
+      "1+ years in an analytics role or strong equivalent projects.",
+      "Comfortable with SQL and at least one BI tool."
+    ],
+    "niceToHave": [
+      "Python for analysis",
+      "Experience with product analytics tools"
+    ],
+    "benefits": [
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend"
+    ],
+    "skills": [
+      "SQL",
+      "Excel",
+      "Tableau",
+      "Python",
+      "Storytelling"
+    ],
+    "contactEmail": "talent@verdant.ai",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-013",
+    "slug": "junior-python-developer-at-bharat-kirana",
+    "title": "Junior Python Developer",
+    "company": "Bharat Kirana",
+    "companyDomain": "bharatkirana.in",
+    "companyBlurb": "India's fastest-growing retail-tech platform digitizing neighbourhood stores.",
+    "location": "Pune, India",
+    "locationType": "onsite",
+    "employmentType": "full-time",
+    "experienceLevel": "entry",
+    "category": "Engineering",
+    "salaryMin": 820000,
+    "salaryMax": 1320000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-15",
+    "description": "Bharat Kirana is hiring a Junior Python Developer. India's fastest-growing retail-tech platform digitizing neighbourhood stores. As our Junior Python Developer, you will join our platform team to build data services and internal tooling in Python, with strong mentorship from senior engineers. This is a full time, onsite role based in Pune, India. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Build and maintain Python services and internal tools with FastAPI.",
+      "Write clean, well-tested code and participate in code reviews.",
+      "Work with SQL databases and data-processing scripts.",
+      "Help automate workflows and improve developer experience."
+    ],
+    "requirements": [
+      "0–2 years of experience; strong fundamentals in Python and data structures.",
+      "Familiarity with SQL and version control (Git).",
+      "Eagerness to learn and a careful, detail-oriented approach."
+    ],
+    "niceToHave": [
+      "Internship or project experience with FastAPI/Django",
+      "Basic knowledge of Docker"
+    ],
+    "benefits": [
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites"
+    ],
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQL",
+      "Pandas",
+      "Git",
+      "REST"
+    ],
+    "contactEmail": "talent@bharatkirana.in",
+    "verified": true,
+    "featured": true
+  },
+  {
+    "id": "job-014",
+    "slug": "operations-analyst-at-bharat-kirana",
+    "title": "Operations Analyst",
+    "company": "Bharat Kirana",
+    "companyDomain": "bharatkirana.in",
+    "companyBlurb": "India's fastest-growing retail-tech platform digitizing neighbourhood stores.",
+    "location": "Hyderabad, India",
+    "locationType": "hybrid",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Operations",
+    "salaryMin": 1360000,
+    "salaryMax": 2460000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-13",
+    "description": "Bharat Kirana is hiring a Operations Analyst. India's fastest-growing retail-tech platform digitizing neighbourhood stores. As our Operations Analyst, you will make the business run smoother with sharp analysis and better process. This is a full time, hybrid role based in Hyderabad, India. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Analyze operational data and design better processes.",
+      "Build reporting that drives decisions.",
+      "Partner cross-functionally to remove friction."
+    ],
+    "requirements": [
+      "3+ years in operations, strategy or analytics.",
+      "Strong analytical skills and SQL/Excel fluency."
+    ],
+    "niceToHave": [
+      "Automation/scripting skills",
+      "Marketplace experience"
+    ],
+    "benefits": [
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites",
+      "Wellness and mental-health support"
+    ],
+    "skills": [
+      "Operations",
+      "SQL",
+      "Excel",
+      "Process Design",
+      "Analytics"
+    ],
+    "contactEmail": "talent@bharatkirana.in",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-015",
+    "slug": "senior-frontend-engineer-at-tidal-commerce",
+    "title": "Senior Frontend Engineer",
+    "company": "Tidal Commerce",
+    "companyDomain": "tidalcommerce.com",
+    "companyBlurb": "Headless commerce engine powering high-growth D2C brands.",
+    "location": "Remote (Global)",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "senior",
+    "category": "Engineering",
+    "salaryMin": 150000,
+    "salaryMax": 195000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-10",
+    "description": "Tidal Commerce is hiring a Senior Frontend Engineer. Headless commerce engine powering high-growth D2C brands. As our Senior Frontend Engineer, you will own the design system and the most-used surfaces of our product, partnering closely with design to ship interfaces that feel effortless. This is a full time, remote role based in Remote (Global). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Lead frontend architecture for core product areas and mentor other engineers.",
+      "Build accessible, performant UI with React, TypeScript and Next.js.",
+      "Partner with design to evolve our component library and design tokens.",
+      "Set the bar for testing, performance budgets, and code quality."
+    ],
+    "requirements": [
+      "5+ years building production web apps with React and TypeScript.",
+      "Deep understanding of browser performance, accessibility (WCAG) and state management.",
+      "Experience owning features end to end, from spec to rollout."
+    ],
+    "niceToHave": [
+      "Experience with design systems at scale",
+      "Contributions to open source"
+    ],
+    "benefits": [
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites",
+      "Wellness and mental-health support",
+      "Paid volunteering days"
+    ],
+    "skills": [
+      "React",
+      "TypeScript",
+      "Next.js",
+      "Accessibility",
+      "Design Systems",
+      "Testing"
+    ],
+    "contactEmail": "talent@tidalcommerce.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-016",
+    "slug": "product-manager-at-tidal-commerce",
+    "title": "Product Manager",
+    "company": "Tidal Commerce",
+    "companyDomain": "tidalcommerce.com",
+    "companyBlurb": "Headless commerce engine powering high-growth D2C brands.",
+    "location": "Berlin, Germany",
+    "locationType": "hybrid",
+    "employmentType": "full-time",
+    "experienceLevel": "senior",
+    "category": "Product",
+    "salaryMin": 144000,
+    "salaryMax": 184000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-08",
+    "description": "Tidal Commerce is hiring a Product Manager. Headless commerce engine powering high-growth D2C brands. As our Product Manager, you will own a product area end to end — strategy, discovery, delivery and impact. This is a full time, hybrid role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Set vision and strategy for your area and align stakeholders.",
+      "Run discovery, prioritize ruthlessly, and ship outcomes.",
+      "Define and track the metrics that matter."
+    ],
+    "requirements": [
+      "5+ years in product management shipping impactful products.",
+      "Strong product sense, analytical rigor and communication."
+    ],
+    "niceToHave": [
+      "Technical background",
+      "0→1 product experience"
+    ],
+    "benefits": [
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites",
+      "Wellness and mental-health support",
+      "Paid volunteering days",
+      "Relocation assistance"
+    ],
+    "skills": [
+      "Product Strategy",
+      "Discovery",
+      "Roadmapping",
+      "Analytics",
+      "Stakeholder Mgmt"
+    ],
+    "contactEmail": "talent@tidalcommerce.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-017",
+    "slug": "data-engineer-at-meridian-analytics",
+    "title": "Data Engineer",
+    "company": "Meridian Analytics",
+    "companyDomain": "meridiananalytics.co",
+    "companyBlurb": "Decision-intelligence software turning messy operational data into clarity.",
+    "location": "Remote (Global)",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Data & AI",
+    "salaryMin": 126000,
+    "salaryMax": 166000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-05",
+    "description": "Meridian Analytics is hiring a Data Engineer. Decision-intelligence software turning messy operational data into clarity. As our Data Engineer, you will build the data platform the whole company relies on. This is a full time, remote role based in Remote (Global). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Build and maintain reliable batch and streaming data pipelines.",
+      "Model the warehouse with dbt and guarantee data quality.",
+      "Partner with analysts and scientists to unlock datasets."
+    ],
+    "requirements": [
+      "3+ years in data engineering.",
+      "Strong SQL/Python and experience with modern data stacks."
+    ],
+    "niceToHave": [
+      "Streaming (Kafka/Flink) experience",
+      "Data-contract practices"
+    ],
+    "benefits": [
+      "Quarterly team offsites",
+      "Wellness and mental-health support",
+      "Paid volunteering days",
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents"
+    ],
+    "skills": [
+      "Python",
+      "SQL",
+      "dbt",
+      "Airflow",
+      "Spark",
+      "Snowflake"
+    ],
+    "contactEmail": "talent@meridiananalytics.co",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-018",
+    "slug": "technical-product-manager-at-meridian-analytics",
+    "title": "Technical Product Manager",
+    "company": "Meridian Analytics",
+    "companyDomain": "meridiananalytics.co",
+    "companyBlurb": "Decision-intelligence software turning messy operational data into clarity.",
+    "location": "Berlin, Germany",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "senior",
+    "category": "Product",
+    "salaryMin": 155000,
+    "salaryMax": 200000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-03",
+    "description": "Meridian Analytics is hiring a Technical Product Manager. Decision-intelligence software turning messy operational data into clarity. As our Technical Product Manager, you will own our platform and developer-facing products end to end. This is a full time, remote role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Set strategy for platform and API products.",
+      "Work deeply with engineering on technical trade-offs.",
+      "Obsess over developer experience and reliability."
+    ],
+    "requirements": [
+      "5+ years in product, with strong technical depth.",
+      "Experience with APIs/platform and developer audiences."
+    ],
+    "niceToHave": [
+      "Engineering background",
+      "Open-source community experience"
+    ],
+    "benefits": [
+      "Wellness and mental-health support",
+      "Paid volunteering days",
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours"
+    ],
+    "skills": [
+      "Platform PM",
+      "APIs",
+      "System Design",
+      "Analytics",
+      "Developer Experience"
+    ],
+    "contactEmail": "talent@meridiananalytics.co",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-019",
+    "slug": "senior-product-designer-at-quill-co",
+    "title": "Senior Product Designer",
+    "company": "Quill & Co",
+    "companyDomain": "quilland.co",
+    "companyBlurb": "A content and knowledge platform for teams that write to think.",
+    "location": "Remote (Global)",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "senior",
+    "category": "Design",
+    "salaryMin": 132000,
+    "salaryMax": 172000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-31",
+    "description": "Quill & Co is hiring a Senior Product Designer. A content and knowledge platform for teams that write to think. As our Senior Product Designer, you will shape the end-to-end experience of products people use every day. This is a full time, remote role based in Remote (Global). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Own design for major product areas from discovery to delivery.",
+      "Run research, craft flows, and prototype interactions.",
+      "Raise the craft bar and contribute to the design system."
+    ],
+    "requirements": [
+      "5+ years designing digital products with a strong portfolio.",
+      "Fluency in Figma and modern prototyping."
+    ],
+    "niceToHave": [
+      "Motion / interaction design skills",
+      "Front-end literacy"
+    ],
+    "benefits": [
+      "Paid volunteering days",
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget"
+    ],
+    "skills": [
+      "Product Design",
+      "Figma",
+      "Prototyping",
+      "User Research",
+      "Design Systems"
+    ],
+    "contactEmail": "talent@quilland.co",
+    "verified": true,
+    "featured": true
+  },
+  {
+    "id": "job-020",
+    "slug": "seo-specialist-at-quill-co",
+    "title": "SEO Specialist",
+    "company": "Quill & Co",
+    "companyDomain": "quilland.co",
+    "companyBlurb": "A content and knowledge platform for teams that write to think.",
+    "location": "Berlin, Germany",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Marketing",
+    "salaryMin": 86000,
+    "salaryMax": 116000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-29",
+    "description": "Quill & Co is hiring a SEO Specialist. A content and knowledge platform for teams that write to think. As our SEO Specialist, you will grow organic reach with technical rigor and great content. This is a full time, remote role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Own technical and content SEO strategy.",
+      "Run audits, fix issues, and grow rankings.",
+      "Report on organic growth and opportunities."
+    ],
+    "requirements": [
+      "3+ years in SEO with demonstrable results.",
+      "Strong grasp of technical SEO and analytics."
+    ],
+    "niceToHave": [
+      "Programmatic SEO experience",
+      "Basic HTML/CSS"
+    ],
+    "benefits": [
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs"
+    ],
+    "skills": [
+      "SEO",
+      "Technical SEO",
+      "Content",
+      "Analytics",
+      "Link Building"
+    ],
+    "contactEmail": "talent@quilland.co",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-021",
+    "slug": "devops-site-reliability-engineer-at-solaris-grid",
+    "title": "DevOps / Site Reliability Engineer",
+    "company": "Solaris Grid",
+    "companyDomain": "solarisgrid.energy",
+    "companyBlurb": "Software for planning, financing, and operating distributed solar assets.",
+    "location": "Remote (Global)",
+    "locationType": "hybrid",
+    "employmentType": "full-time",
+    "experienceLevel": "senior",
+    "category": "Engineering",
+    "salaryMin": 143000,
+    "salaryMax": 188000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-26",
+    "description": "Solaris Grid is hiring a DevOps / Site Reliability Engineer. Software for planning, financing, and operating distributed solar assets. As our DevOps / Site Reliability Engineer, you will keep our platform fast, secure and reliable through great tooling and automation. This is a full time, hybrid role based in Remote (Global). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Own infrastructure-as-code, CI/CD pipelines and release automation.",
+      "Improve observability, on-call, and incident response.",
+      "Harden security posture and manage cost/performance trade-offs.",
+      "Partner with product teams to make the paved road delightful."
+    ],
+    "requirements": [
+      "4+ years in DevOps/SRE roles running production Kubernetes.",
+      "Strong with Terraform, AWS/GCP and CI/CD systems.",
+      "Calm, systematic approach to incidents and reliability."
+    ],
+    "niceToHave": [
+      "Experience with GitHub Actions at scale",
+      "Security certifications"
+    ],
+    "benefits": [
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave"
+    ],
+    "skills": [
+      "Kubernetes",
+      "Terraform",
+      "AWS",
+      "CI/CD",
+      "Observability",
+      "Linux"
+    ],
+    "contactEmail": "talent@solarisgrid.energy",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-022",
+    "slug": "operations-analyst-at-solaris-grid",
+    "title": "Operations Analyst",
+    "company": "Solaris Grid",
+    "companyDomain": "solarisgrid.energy",
+    "companyBlurb": "Software for planning, financing, and operating distributed solar assets.",
+    "location": "Berlin, Germany",
+    "locationType": "hybrid",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Operations",
+    "salaryMin": 85000,
+    "salaryMax": 115000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-24",
+    "description": "Solaris Grid is hiring a Operations Analyst. Software for planning, financing, and operating distributed solar assets. As our Operations Analyst, you will make the business run smoother with sharp analysis and better process. This is a full time, hybrid role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Analyze operational data and design better processes.",
+      "Build reporting that drives decisions.",
+      "Partner cross-functionally to remove friction."
+    ],
+    "requirements": [
+      "3+ years in operations, strategy or analytics.",
+      "Strong analytical skills and SQL/Excel fluency."
+    ],
+    "niceToHave": [
+      "Automation/scripting skills",
+      "Marketplace experience"
+    ],
+    "benefits": [
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend"
+    ],
+    "skills": [
+      "Operations",
+      "SQL",
+      "Excel",
+      "Process Design",
+      "Analytics"
+    ],
+    "contactEmail": "talent@solarisgrid.energy",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-023",
+    "slug": "brand-visual-designer-at-kettle-studio",
+    "title": "Brand & Visual Designer",
+    "company": "Kettle Studio",
+    "companyDomain": "kettle.studio",
+    "companyBlurb": "A product design studio-turned-SaaS building tools for creative teams.",
+    "location": "Remote (Global)",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Design",
+    "salaryMin": 104000,
+    "salaryMax": 139000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-21",
+    "description": "Kettle Studio is hiring a Brand & Visual Designer. A product design studio-turned-SaaS building tools for creative teams. As our Brand & Visual Designer, you will give our brand a distinctive, memorable voice across every surface. This is a full time, remote role based in Remote (Global). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Own brand systems across web, product and campaigns.",
+      "Design memorable assets and guard visual consistency.",
+      "Collaborate with marketing and product design."
+    ],
+    "requirements": [
+      "4+ years in brand/visual design with a standout portfolio.",
+      "Mastery of typography, layout and design tools."
+    ],
+    "niceToHave": [
+      "Motion/After Effects",
+      "Illustration"
+    ],
+    "benefits": [
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites"
+    ],
+    "skills": [
+      "Visual Design",
+      "Branding",
+      "Typography",
+      "Figma",
+      "Motion"
+    ],
+    "contactEmail": "talent@kettle.studio",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-024",
+    "slug": "associate-product-manager-at-kettle-studio",
+    "title": "Associate Product Manager",
+    "company": "Kettle Studio",
+    "companyDomain": "kettle.studio",
+    "companyBlurb": "A product design studio-turned-SaaS building tools for creative teams.",
+    "location": "Berlin, Germany",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "entry",
+    "category": "Product",
+    "salaryMin": 86000,
+    "salaryMax": 116000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-19",
+    "description": "Kettle Studio is hiring a Associate Product Manager. A product design studio-turned-SaaS building tools for creative teams. As our Associate Product Manager, you will learn the craft of product management on a high-impact team. This is a full time, remote role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Support discovery, specs and delivery for your squad.",
+      "Dig into data to inform decisions.",
+      "Coordinate across design and engineering."
+    ],
+    "requirements": [
+      "0–2 years experience; sharp thinking and strong communication.",
+      "Curiosity, ownership, and comfort with ambiguity."
+    ],
+    "niceToHave": [
+      "Internship in product/consulting",
+      "Basic SQL"
+    ],
+    "benefits": [
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites",
+      "Wellness and mental-health support"
+    ],
+    "skills": [
+      "Product Sense",
+      "Analytics",
+      "Communication",
+      "SQL",
+      "User Empathy"
+    ],
+    "contactEmail": "talent@kettle.studio",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-025",
+    "slug": "financial-analyst-at-harbor-financial",
+    "title": "Financial Analyst",
+    "company": "Harbor Financial",
+    "companyDomain": "harborfin.com",
+    "companyBlurb": "Wealth and treasury tooling for startups and their finance teams.",
+    "location": "Remote (India)",
+    "locationType": "hybrid",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Finance",
+    "salaryMin": 1500000,
+    "salaryMax": 2900000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-15",
+    "description": "Harbor Financial is hiring a Financial Analyst. Wealth and treasury tooling for startups and their finance teams. As our Financial Analyst, you will be the analytical engine behind smart financial decisions. This is a full time, hybrid role based in Remote (India). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Build and maintain financial models and forecasts.",
+      "Partner with leaders on budgets and business cases.",
+      "Turn numbers into clear recommendations."
+    ],
+    "requirements": [
+      "3+ years in FP&A, banking or corporate finance.",
+      "Excellent modeling skills and business judgment."
+    ],
+    "niceToHave": [
+      "SQL for self-serve analysis",
+      "SaaS metrics expertise"
+    ],
+    "benefits": [
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites",
+      "Wellness and mental-health support",
+      "Paid volunteering days"
+    ],
+    "skills": [
+      "FP&A",
+      "Modeling",
+      "Excel",
+      "SQL",
+      "Forecasting"
+    ],
+    "contactEmail": "talent@harborfin.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-026",
+    "slug": "account-executive-at-harbor-financial",
+    "title": "Account Executive",
+    "company": "Harbor Financial",
+    "companyDomain": "harborfin.com",
+    "companyBlurb": "Wealth and treasury tooling for startups and their finance teams.",
+    "location": "Berlin, Germany",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Sales",
+    "salaryMin": 92000,
+    "salaryMax": 132000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-13",
+    "description": "Harbor Financial is hiring a Account Executive. Wealth and treasury tooling for startups and their finance teams. As our Account Executive, you will own the full sales cycle and help customers succeed with our product. This is a full time, remote role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Manage pipeline from qualification to close.",
+      "Run compelling discovery and demos.",
+      "Partner with CS for smooth handoffs."
+    ],
+    "requirements": [
+      "3+ years in B2B/SaaS closing roles with quota attainment.",
+      "Consultative, organized, and resilient."
+    ],
+    "niceToHave": [
+      "Experience selling to technical buyers",
+      "MEDDIC/SPICED familiarity"
+    ],
+    "benefits": [
+      "Top-tier hardware and a home-office stipend",
+      "Quarterly team offsites",
+      "Wellness and mental-health support",
+      "Paid volunteering days",
+      "Relocation assistance"
+    ],
+    "skills": [
+      "B2B Sales",
+      "Discovery",
+      "Negotiation",
+      "CRM",
+      "Forecasting"
+    ],
+    "contactEmail": "talent@harborfin.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-027",
+    "slug": "people-operations-manager-at-peppermint-hr",
+    "title": "People Operations Manager",
+    "company": "Peppermint HR",
+    "companyDomain": "pepperminthr.com",
+    "companyBlurb": "People operations software that makes small teams feel enterprise-ready.",
+    "location": "Remote (Global)",
+    "locationType": "hybrid",
+    "employmentType": "full-time",
+    "experienceLevel": "senior",
+    "category": "Operations",
+    "salaryMin": 106000,
+    "salaryMax": 146000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-10",
+    "description": "Peppermint HR is hiring a People Operations Manager. People operations software that makes small teams feel enterprise-ready. As our People Operations Manager, you will build the people programs that make this a place great people never want to leave. This is a full time, hybrid role based in Remote (Global). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Own people processes across the employee lifecycle.",
+      "Improve onboarding, performance and engagement programs.",
+      "Keep us compliant and caring as we scale."
+    ],
+    "requirements": [
+      "5+ years in People Ops / HR at growing companies.",
+      "Pragmatic, people-first, and detail-oriented."
+    ],
+    "niceToHave": [
+      "Experience scaling teams 50→200",
+      "HRIS implementation"
+    ],
+    "benefits": [
+      "Quarterly team offsites",
+      "Wellness and mental-health support",
+      "Paid volunteering days",
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents"
+    ],
+    "skills": [
+      "People Ops",
+      "HR",
+      "Onboarding",
+      "Culture",
+      "Compliance"
+    ],
+    "contactEmail": "talent@pepperminthr.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-028",
+    "slug": "customer-success-manager-at-peppermint-hr",
+    "title": "Customer Success Manager",
+    "company": "Peppermint HR",
+    "companyDomain": "pepperminthr.com",
+    "companyBlurb": "People operations software that makes small teams feel enterprise-ready.",
+    "location": "Berlin, Germany",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Customer Support",
+    "salaryMin": 88000,
+    "salaryMax": 123000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-08",
+    "description": "Peppermint HR is hiring a Customer Success Manager. People operations software that makes small teams feel enterprise-ready. As our Customer Success Manager, you will make our customers wildly successful and turn them into advocates. This is a full time, remote role based in Berlin, Germany. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Own onboarding, adoption and renewals for your book.",
+      "Be the trusted advisor customers rely on.",
+      "Surface product feedback that shapes the roadmap."
+    ],
+    "requirements": [
+      "3+ years in CSM or account management in SaaS.",
+      "Empathetic, organized, and commercially minded."
+    ],
+    "niceToHave": [
+      "Technical product experience",
+      "Data fluency"
+    ],
+    "benefits": [
+      "Wellness and mental-health support",
+      "Paid volunteering days",
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours"
+    ],
+    "skills": [
+      "Customer Success",
+      "Onboarding",
+      "Account Mgmt",
+      "Communication",
+      "Analytics"
+    ],
+    "contactEmail": "talent@pepperminthr.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-029",
+    "slug": "qa-automation-engineer-at-lumen-systems",
+    "title": "QA Automation Engineer",
+    "company": "Lumen Systems",
+    "companyDomain": "lumensystems.io",
+    "companyBlurb": "Cloud infrastructure that makes running secure, global services boringly reliable.",
+    "location": "Hyderabad, India",
+    "locationType": "hybrid",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Engineering",
+    "salaryMin": 1500000,
+    "salaryMax": 2800000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "year",
+    "postedAt": "2026-07-19",
+    "description": "Lumen Systems is hiring a QA Automation Engineer. Cloud infrastructure that makes running secure, global services boringly reliable. As our QA Automation Engineer, you will build the automated testing that lets us ship quickly with confidence. This is a full time, hybrid role based in Hyderabad, India. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Design and maintain end-to-end and API test suites.",
+      "Integrate testing into CI/CD and improve flake resistance.",
+      "Partner with engineers to build quality in from the start."
+    ],
+    "requirements": [
+      "3+ years in test automation with modern frameworks.",
+      "Strong scripting skills (TypeScript or Python)."
+    ],
+    "niceToHave": [
+      "Performance/load testing experience",
+      "Accessibility testing"
+    ],
+    "benefits": [
+      "Paid volunteering days",
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget"
+    ],
+    "skills": [
+      "Playwright",
+      "TypeScript",
+      "CI/CD",
+      "API Testing",
+      "Python"
+    ],
+    "contactEmail": "talent@lumensystems.io",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-030",
+    "slug": "customer-support-specialist-at-cadence-health",
+    "title": "Customer Support Specialist",
+    "company": "Cadence Health",
+    "companyDomain": "cadencehealth.com",
+    "companyBlurb": "Digital health platform helping clinics deliver proactive, personalized care.",
+    "location": "Remote (US)",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "entry",
+    "category": "Customer Support",
+    "salaryMin": 59000,
+    "salaryMax": 79000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-15",
+    "description": "Cadence Health is hiring a Customer Support Specialist. Digital health platform helping clinics deliver proactive, personalized care. As our Customer Support Specialist, you will be the friendly, expert first line of help for our customers. This is a full time, remote role based in Remote (US). We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Resolve customer issues with care and speed.",
+      "Write clear help content and escalate well.",
+      "Spot patterns and advocate for fixes."
+    ],
+    "requirements": [
+      "1+ years in a customer-facing support role.",
+      "Excellent writing and a genuine love of helping people."
+    ],
+    "niceToHave": [
+      "Experience with support tooling (Zendesk/Intercom)",
+      "A second language"
+    ],
+    "benefits": [
+      "Relocation assistance",
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs"
+    ],
+    "skills": [
+      "Support",
+      "Communication",
+      "Troubleshooting",
+      "Empathy",
+      "Documentation"
+    ],
+    "contactEmail": "talent@cadencehealth.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-031",
+    "slug": "growth-marketing-manager-at-verdant-ai",
+    "title": "Growth Marketing Manager",
+    "company": "Verdant AI",
+    "companyDomain": "verdant.ai",
+    "companyBlurb": "Applied-AI studio building climate-intelligence products for enterprise.",
+    "location": "Singapore",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "mid",
+    "category": "Marketing",
+    "salaryMin": 101000,
+    "salaryMax": 136000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-10",
+    "description": "Verdant AI is hiring a Growth Marketing Manager. Applied-AI studio building climate-intelligence products for enterprise. As our Growth Marketing Manager, you will drive sustainable, measurable growth across channels. This is a full time, remote role based in Singapore. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Own acquisition and lifecycle experiments end to end.",
+      "Manage budgets and optimize channels against CAC/LTV.",
+      "Partner with product on activation and retention."
+    ],
+    "requirements": [
+      "4+ years in growth or performance marketing.",
+      "Data-driven, comfortable across paid, SEO and lifecycle."
+    ],
+    "niceToHave": [
+      "SQL / analytics fluency",
+      "B2B SaaS experience"
+    ],
+    "benefits": [
+      "Comprehensive health, dental & vision cover for you and dependents",
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave"
+    ],
+    "skills": [
+      "Performance Marketing",
+      "SEO",
+      "Analytics",
+      "Lifecycle",
+      "Experimentation"
+    ],
+    "contactEmail": "talent@verdant.ai",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-032",
+    "slug": "sales-development-representative-at-northwind-labs",
+    "title": "Sales Development Representative",
+    "company": "Northwind Labs",
+    "companyDomain": "northwindlabs.com",
+    "companyBlurb": "A developer-tools company building the observability layer for modern data teams.",
+    "location": "Gurugram, India",
+    "locationType": "onsite",
+    "employmentType": "full-time",
+    "experienceLevel": "entry",
+    "category": "Sales",
+    "salaryMin": 800000,
+    "salaryMax": 1500000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "year",
+    "postedAt": "2026-08-13",
+    "description": "Northwind Labs is hiring a Sales Development Representative. A developer-tools company building the observability layer for modern data teams. As our Sales Development Representative, you will start your sales career generating pipeline for a fast-growing team. This is a full time, onsite role based in Gurugram, India. We care deeply about craft, ownership, and doing right by our users.",
+    "responsibilities": [
+      "Research accounts and run thoughtful outbound.",
+      "Book qualified meetings for AEs.",
+      "Iterate on messaging with data."
+    ],
+    "requirements": [
+      "0–2 years experience; hungry, coachable, and articulate.",
+      "Strong written and verbal communication."
+    ],
+    "niceToHave": [
+      "Prior SDR/BDR internship",
+      "Interest in tech"
+    ],
+    "benefits": [
+      "Flexible, results-first working hours",
+      "Annual learning & conference budget",
+      "Meaningful equity / ESOPs",
+      "Generous paid time off + parental leave",
+      "Top-tier hardware and a home-office stipend"
+    ],
+    "skills": [
+      "Prospecting",
+      "Outbound",
+      "CRM",
+      "Communication",
+      "Research"
+    ],
+    "contactEmail": "talent@northwindlabs.com",
+    "verified": true,
+    "featured": false
+  },
+  {
+    "id": "job-scam-1",
+    "title": "Work-From-Home Data Entry — Earn ₹5000/day (No Experience!)",
+    "company": "Global Staffing Solutions",
+    "companyBlurb": "Immediate openings for online data entry operators across India.",
+    "location": "Remote (India)",
+    "locationType": "remote",
+    "employmentType": "part-time",
+    "experienceLevel": "entry",
+    "category": "Operations",
+    "salaryMin": 120000,
+    "salaryMax": 150000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "month",
+    "description": "URGENT hiring! Simple online data entry job you can do from home in your free time. No experience required and no interview needed — you are hired on the spot. A small refundable registration fee of ₹1500 is required to activate your account and send your starter kit. Limited slots available, so apply within 24 hours! Guaranteed income every week.",
+    "responsibilities": [
+      "Type simple data from images into a form.",
+      "Submit daily targets to receive your daily payout."
+    ],
+    "requirements": [
+      "Own laptop and internet.",
+      "Pay the one-time refundable registration fee to get started."
+    ],
+    "benefits": [
+      "Work from home",
+      "Daily payout",
+      "Flexible hours"
+    ],
+    "skills": [
+      "Typing",
+      "Data Entry"
+    ],
+    "contactEmail": "globalstaffing.hr2026@gmail.com",
+    "verified": false,
+    "slug": "work-from-home-data-entry-earn-5000-day-no-experience-at-global-staffing-solutions",
+    "postedAt": "2026-08-15",
+    "niceToHave": [],
+    "featured": false
+  },
+  {
+    "id": "job-scam-2",
+    "title": "Remote Payment Processing Agent",
+    "company": "Trans-Atlantic Logistics",
+    "companyBlurb": "International logistics firm seeking remote payment agents.",
+    "location": "Remote (Global)",
+    "locationType": "remote",
+    "employmentType": "contract",
+    "experienceLevel": "entry",
+    "category": "Finance",
+    "salaryMin": 4000,
+    "salaryMax": 6000,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "month",
+    "description": "Great opportunity to earn from home as a payment processing agent. You will receive funds into your personal bank account, deposit the check we send you, keep 10% as your commission, and wire the remaining money to our overseas suppliers via crypto. We will need your bank account details and a copy of your passport to set up your profile. Contact our hiring manager directly on WhatsApp to start immediately.",
+    "responsibilities": [
+      "Receive and forward payments on behalf of the company.",
+      "Deposit checks and wire the remaining funds to suppliers."
+    ],
+    "requirements": [
+      "Active personal bank account.",
+      "Share bank account details and passport copy to onboard."
+    ],
+    "benefits": [
+      "Weekly commission",
+      "Work from anywhere"
+    ],
+    "skills": [
+      "Banking",
+      "Coordination"
+    ],
+    "contactEmail": "hr.transatlantic@gmail.com",
+    "verified": false,
+    "slug": "remote-payment-processing-agent-at-trans-atlantic-logistics",
+    "postedAt": "2026-08-14",
+    "niceToHave": [],
+    "featured": false
+  },
+  {
+    "id": "job-scam-3",
+    "title": "Marketing Assistant — Immediate Start!!!",
+    "company": "BrightFuture Media",
+    "companyDomain": "brightfuture-media.co",
+    "companyBlurb": "Fast-growing media agency hiring marketing assistants now.",
+    "location": "Remote (Global)",
+    "locationType": "remote",
+    "employmentType": "full-time",
+    "experienceLevel": "entry",
+    "category": "Marketing",
+    "salaryMin": 900,
+    "salaryMax": 1200,
+    "salaryCurrency": "USD",
+    "salaryPeriod": "hour",
+    "description": "Congratulations, you are pre-selected! Earn $1000 per day from home, part-time, with no experience. There is no interview — respond ASAP to secure your position before slots run out. To confirm your onboarding, purchase the training package first and message us on Telegram for next steps.",
+    "responsibilities": [
+      "Like and share social media posts.",
+      "Complete simple daily marketing tasks for instant payment."
+    ],
+    "requirements": [
+      "Smartphone and internet.",
+      "Purchase the training package to unlock higher-paying tasks."
+    ],
+    "benefits": [
+      "Earn from home",
+      "Instant payment",
+      "No experience needed"
+    ],
+    "skills": [
+      "Social Media"
+    ],
+    "contactEmail": "careers@brightfuturemedia-hr.info",
+    "verified": false,
+    "slug": "marketing-assistant-immediate-start-at-brightfuture-media",
+    "postedAt": "2026-08-13",
+    "niceToHave": [],
+    "featured": false
+  }
+]
